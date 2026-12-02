@@ -14,6 +14,12 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] gameTitles = { "Outer Wilds", "Bloons Tower Defense 6", "Papers, Please", "Satisfactory", "Undertale"};
+        int[] minutesPlayed = { 30 * 60, 850 * 60, 24 * 60, 30 * 60, 63 * 60 };
+
+        for(int i = 0; i < gameTitles.Length; i++)
+        {
+            Console.WriteLine($"Jeu : {gameTitles[i]} | Minutes passées dessus : {minutesPlayed[i]}");
+        }
     }
 }
